@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dhanush J | Software Developer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta
+    name="description"
+    content="Portfolio of Dhanush J, software developer with skills in Java, JavaScript, Spring Boot, React, and full-stack development."
+  />
+
+  <style>
+    :root {
+      --bg: #f3f4f6;
+      --bg-alt: #ffffff;
+      --accent: #2563eb;
+      --accent-soft: #e0ecff;
+      --text: #111827;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --radius-lg: 14px;
+      --radius-md: 10px;
+      --shadow-soft: 0 8px 24px rgba(15, 23, 42, 0.06);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .page {
+      max-width: 1040px;
+      margin: 24px auto 40px;
+      padding: 0 16px 32px;
+    }
+
+    /* Top navigation */
+    .top-nav {
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .top-nav a {
+      font-size: 14px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid #d4d4d8;
+      color: var(--muted);
+      background: #ffffff;
+      text-decoration: none;
+      transition: all 0.16s ease;
+    }
+
+    .top-nav a span {
+      color: var(--accent);
+      font-size: 15px;
+      margin-right: 4px;
+    }
+
+    .top-nav a:hover {
+      border-color: var(--accent);
+      color: var(--text);
+      box-shadow: 0 4px 10px rgba(15, 23, 42, 0.06);
+    }
+
+    /* Header card */
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 2.1fr) minmax(0, 1.5fr);
+      gap: 22px;
+      padding: 22px 22px 20px;
+      border-radius: 18px;
+      background: linear-gradient(to right, #ffffff, #f9fafb);
+      border: 1px solid #e5e7eb;
+      box-shadow: var(--shadow-soft);
+      margin-bottom: 22px;
+    }
+
+    .hero-main {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .hero-subtitle {
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--accent);
+    }
+
+    .hero-title {
+      font-size: 30px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+    }
+
+    .hero-summary {
+      margin-top: 4px;
+      font-size: 15px;
+      color: var(--muted);
+      max-width: 640px;
+    }
+
+    .hero-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 8px;
+    }
+
+    .tag {
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid #d4d4d8;
+      background: #f9fafb;
+      color: #374151;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+    }
+
+    .hero-contact {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      align-items: flex-end;
+      justify-content: space-between;
+    }
+
+    .hero-contact-info {
+      text-align: right;
+      font-size: 14px;
+      color: #374151;
+    }
+
+    .hero-contact-info div {
+      margin-bottom: 2px;
+    }
+
+    .hero-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: flex-end;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 14px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--accent);
+      background: #2563eb;
+      color: #ffffff;
+      text-decoration: none;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .btn span.icon {
+      font-size: 15px;
+    }
+
+    .btn:hover {
+      background: #1d4ed8;
+      box-shadow: 0 6px 14px rgba(37, 99, 235, 0.3);
+      text-decoration: none;
+    }
+
+    .btn-secondary {
+      background: #ffffff;
+      color: #1f2933;
+      border-color: #d4d4d8;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--accent);
+      box-shadow: 0 4px 10px rgba(15, 23, 42, 0.06);
+    }
+
+    /* Main content layout */
+    .content {
+      display: grid;
+      grid-template-columns: minmax(0, 2.1fr) minmax(0, 1.5fr);
+      gap: 20px;
+      margin-top: 10px;
+    }
+
+    .section {
+      margin-bottom: 18px;
+      padding: 16px 18px 15px;
+      border-radius: var(--radius-lg);
+      background: var(--bg-alt);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .section-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: #6b7280;
+    }
+
+    .section-accent {
+      width: 36px;
+      height: 2px;
+      border-radius: 999px;
+      background: var(--accent);
+      opacity: 0.6;
+    }
+
+    .section-body {
+      font-size: 14px;
+      color: #374151;
+    }
+
+    /* Education */
+    .edu-item {
+      margin-bottom: 6px;
+    }
+
+    .edu-title {
+      font-weight: 600;
+      font-size: 15px;
+      color: #111827;
+    }
+
+    .edu-meta {
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    /* Skills */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 4px;
+    }
+
+    .skill-block {
+      padding: 10px 11px;
+      border-radius: var(--radius-md);
+      background: #f9fafb;
+      border: 1px solid #e5e7eb;
+    }
+
+    .skill-block h4 {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: #6b7280;
+      margin-bottom: 4px;
+    }
+
+    .skill-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .skill-tag {
+      font-size: 12px;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: #eef2ff;
+      color: #1e3a8a;
+    }
+
+    /* Projects */
+    .project-card {
+      border-radius: var(--radius-md);
+      padding: 11px 12px 10px;
+      background: #f9fafb;
+      border: 1px solid #e5e7eb;
+      margin-bottom: 10px;
+      transition: transform 0.12s ease, box-shadow 0.12s ease, border-color 0.12s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-1px);
+      border-color: var(--accent);
+      box-shadow: 0 10px 20px rgba(15, 23, 42, 0.08);
+    }
+
+    .project-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 4px;
+    }
+
+    .project-title {
+      font-size: 15px;
+      font-weight: 600;
+      color: #111827;
+    }
+
+    .project-tagline {
+      font-size: 13px;
+      color: var(--accent);
+    }
+
+    .project-tech {
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 3px;
+    }
+
+    .project-body {
+      font-size: 14px;
+      color: #374151;
+    }
+
+    .project-body ul {
+      padding-left: 18px;
+      margin-top: 4px;
+    }
+
+    .project-body li {
+      margin-bottom: 3px;
+    }
+
+    /* Achievements, Certifications, Soft skills */
+    .pill-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 2px;
+    }
+
+    .pill {
+      font-size: 12px;
+      padding: 4px 8px;
+      border-radius: 999px;
+      border: 1px solid #e5e7eb;
+      background: #f9fafb;
+      color: #374151;
+    }
+
+    .soft-skill-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 2px;
+    }
+
+    .soft-pill {
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: #e0f2fe;
+      border: 1px solid #bfdbfe;
+      color: #1e3a8a;
+      white-space: nowrap;
+    }
+
+    /* Footer */
+    .footer {
+      margin-top: 18px;
+      font-size: 12px;
+      color: #9ca3af;
+      text-align: center;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .hero-contact {
+        align-items: flex-start;
+      }
+
+      .hero-contact-info {
+        text-align: left;
+      }
+
+      .hero-links {
+        justify-content: flex-start;
+      }
+
+      .content {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .hero {
+        padding: 18px 14px;
+      }
+
+      .hero-title {
+        font-size: 26px;
+      }
+
+      .hero-subtitle {
+        font-size: 13px;
+        letter-spacing: 0.14em;
+      }
+
+      .skills-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .page {
+        margin-top: 18px;
+        padding-bottom: 24px;
+      }
+    }
+
+    /* Print / Save as PDF */
+    @media print {
+      body {
+        background: #ffffff;
+      }
+
+      .page {
+        box-shadow: none;
+        margin: 0;
+      }
+
+      .hero,
+      .section {
+        box-shadow: none;
+      }
+
+      .top-nav {
+        display: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page">
+    <nav class="top-nav">
+      <a href="#projects"><span>★</span>Projects</a>
+      <a href="#skills"><span>☰</span>Skills</a>
+      <a href="#" onclick="window.print(); return false;">
+        <span>⬇</span>Download PDF
+      </a>
+    </nav>
+
+    <!-- Header -->
+    <header class="hero">
+      <div class="hero-main">
+        <div class="hero-subtitle">
+          Software Developer • Full-Stack • DSA
+        </div>
+
+        <h1 class="hero-title">Dhanush J</h1>
+
+        <p class="hero-summary">
+          Detail-oriented and motivated software developer with strong
+          foundations in data structures, algorithms, and full-stack
+          development. Proficient in Java, JavaScript, and backend
+          technologies, with hands-on experience building AI-driven and
+          web-based applications. Solved 200+ coding problems,
+          demonstrating solid problem-solving and analytical skills.
+        </p>
+
+        <div class="hero-tags">
+          <span class="tag">Java</span>
+          <span class="tag">Spring Boot</span>
+          <span class="tag">React & Node.js</span>
+          <span class="tag">Data Structures & Algorithms</span>
+          <span class="tag">AI-Driven Apps</span>
+        </div>
+      </div>
+
+      <aside class="hero-contact">
+        <div class="hero-contact-info">
+          <div>Bangalore, Karnataka</div>
+          <div>
+            <a href="tel:+919876543210">+91-98765-43210</a>
+          </div>
+          <div>
+            <a href="mailto:dhanushj615@gmail.com">
+              dhanushj615@gmail.com
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-links">
+          <a
+            class="btn"
+            href="https://github.com/dhanush-19007"
+            target="_blank"
+            rel="noopener"
+          >
+            <span class="icon">💻</span> GitHub
+          </a>
+
+          <a
+            class="btn btn-secondary"
+            href="https://www.linkedin.com/in/dhanush-j-35a688311?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+            target="_blank"
+            rel="noopener"
+          >
+            <span class="icon">🔗</span> LinkedIn
+          </a>
+        </div>
+      </aside>
+    </header>
+
+    <!-- Main content -->
+    <main class="content">
+
+      <!-- Left column -->
+      <section>
+
+        <!-- Education -->
+        <div class="section">
+          <div class="section-header">
+            <h2 class="section-title">Education</h2>
+            <div class="section-accent"></div>
+          </div>
+
+          <div class="section-body">
+            <div class="edu-item">
+              <div class="edu-title">
+                Bachelor of Engineering in Computer Science
+              </div>
+
+              <div class="edu-meta">
+                KS Institute of Technology • Expected Graduation: 2027 •
+                CGPA: 7.5
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Projects -->
+        <div class="section" id="projects">
+          <div class="section-header">
+            <h2 class="section-title">Selected Projects</h2>
+            <div class="section-accent"></div>
+          </div>
+
+          <div class="section-body">
+
+            <!-- Project 1 -->
+            <article class="project-card">
+              <div class="project-header">
+                <h3 class="project-title">
+                  AI-Based Database Assistant for Non-Technical Users
+                </h3>
+
+                <span class="project-tagline">
+                  AI • Full-Stack
+                </span>
+              </div>
+
+              <div class="project-tech">
+                HTML, CSS, JavaScript, Node.js, Generative AI
+              </div>
+
+              <div class="project-body">
+                <ul>
+                  <li>
+                    Built an AI-powered assistant that enables
+                    non-technical users to query databases without writing SQL.
+                  </li>
+
+                  <li>
+                    Integrated generative AI to convert natural language into optimized database queries.
+                  </li>
+
+                  <li>
+                    Improved accessibility and reduced dependency on technical teams
+                    for routine data operations.
+                  </li>
+
+                  <li>
+                    Designed a clean, user-friendly interface for seamless interaction
+                    and quick insights.
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article class="project-card">
+              <div class="project-header">
+                <h3 class="project-title">
+                  HostelHub: A Smart Hostel Management System
+                </h3>
+
+                <span class="project-tagline">
+                  Backend • REST APIs
+                </span>
+              </div>
+
+              <div class="project-tech">
+                Java, Spring Boot, JDBC, Machine Learning, PostgreSQL
+              </div>
+
+              <div class="project-body">
+                <ul>
+                  <li>
+                    Developed a backend-based hostel management system to manage student room allocation, room preferences, and complaint handling.
+                  </li>
+
+                  <li>
+                    Implemented RESTful APIs for room allocation, room details retrieval, complaint submission, and complaint resolution.
+                  </li>
+
+                  <li>
+                    Enabled efficient tracking of student room status and streamlined hostel administration workflows.
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- Project 3 -->
+            <article class="project-card">
+              <div class="project-header">
+                <h3 class="project-title">
+                  Animal Footprint Detection System (In Progress)
+                </h3>
+
+                <span class="project-tagline">
+                  Computer Vision • ML
+                </span>
+              </div>
+
+              <div class="project-tech">
+                Python, Machine Learning
+              </div>
+
+              <div class="project-body">
+                <ul>
+                  <li>
+                    Designing an intelligent system to identify animal species from footprint images.
+                  </li>
+
+                  <li>
+                    Aims to support wildlife monitoring and ecological research workflows.
+                  </li>
+
+                  <li>
+                    Planning an image processing and classification pipeline for accurate species detection.
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Right column -->
+      <section>
+
+        <!-- Skills -->
+        <div class="section" id="skills">
+          <div class="section-header">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="section-accent"></div>
+          </div>
+
+          <div class="section-body">
+            <div class="skills-grid">
+
+              <div class="skill-block">
+                <h4>Programming</h4>
+
+                <div class="skill-tags">
+                  <span class="skill-tag">Java</span>
+                  <span class="skill-tag">C</span>
+                  <span class="skill-tag">Python (Basics)</span>
+                  <span class="skill-tag">JavaScript</span>
+                </div>
+              </div>
+
+              <div class="skill-block">
+                <h4>Web & Frameworks</h4>
+
+                <div class="skill-tags">
+                  <span class="skill-tag">HTML</span>
+                  <span class="skill-tag">CSS</span>
+                  <span class="skill-tag">React.js</span>
+                  <span class="skill-tag">Node.js</span>
+                  <span class="skill-tag">Spring Boot</span>
+                </div>
+              </div>
+
+              <div class="skill-block">
+                <h4>Databases</h4>
+
+                <div class="skill-tags">
+                  <span class="skill-tag">MySQL</span>
+                  <span class="skill-tag">PostgreSQL</span>
+                </div>
+              </div>
+
+              <div class="skill-block">
+                <h4>Tools</h4>
+
+                <div class="skill-tags">
+                  <span class="skill-tag">Maven</span>
+                  <span class="skill-tag">Docker</span>
+                  <span class="skill-tag">VS Code</span>
+                  <span class="skill-tag">Git</span>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- Soft skills -->
+        <div class="section">
+          <div class="section-header">
+            <h2 class="section-title">
+              Soft Skills & Core Strengths
+            </h2>
+
+            <div class="section-accent"></div>
+          </div>
+
+          <div class="section-body">
+            <div class="soft-skill-grid">
+              <span class="soft-pill">Effective communication</span>
+              <span class="soft-pill">Team collaboration</span>
+              <span class="soft-pill">Analytical problem-solving</span>
+              <span class="soft-pill">Adaptability</span>
+              <span class="soft-pill">Time management</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Achievements -->
+        <div class="section">
+          <div class="section-header">
+            <h2 class="section-title">Achievements</h2>
+            <div class="section-accent"></div>
+          </div>
+
+          <div class="section-body">
+            <div class="pill-list">
+              <span class="pill">
+                Solved 200+ problems on DSA platforms
+              </span>
+
+              <span class="pill">
+                Strong understanding of time complexity and optimization
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Certifications -->
+        <div class="section">
+          <div class="section-header">
+            <h2 class="section-title">Certifications</h2>
+            <div class="section-accent"></div>
+          </div>
+
+          <div class="section-body">
+            <ul style="margin-left: 18px;">
+              <li>
+                Data Structures and Algorithms using Java – Udemy
+              </li>
+
+              <li>
+                Java Spring Framework – Udemy
+              </li>
+            </ul>
+          </div>
+        </div>
+
+      </section>
+    </main>
+
+    <footer class="footer">
+      © <span id="year"></span> Dhanush J • Portfolio
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+  </script>
+</body>
+</html>
